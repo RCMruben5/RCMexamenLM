@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AutoRutas S.L. - Panel de control</title>
+</head>
+<body>
+	<div class="container">
+		<div class="formulario">
+			<h3>[Formulario] Nuevo Vehículo</h3>
+			<form id="formCoche" onsubmit="return false">
+				<label>Matrícula:<br> <input type="text" id="matricula"
+					required>
+				</label><br>
+				<br> <label>Modelo:<br> <input type="text"
+					id="modelo" required>
+				</label><br>
+				<br> <label>Precio/Día (euros):<br> <input
+					type="number" id="precio" min="1" required>
+				</label><br>
+				<br> <label>Fecha última ITV:<br> <input
+					type="date" id="fechaITV" required>
+				</label><br>
+				<br>
+				<button type="submit" id="btnRegistrar">+ Añadir a la Flota</button>
+			</form>
+		</div>
+		<div class="tabla">
+			<div>
+				Filtros:
+				<button id="btnVerTodos">Ver todos</button>
+				<button id="btnVerPremium">Premium (>50€)</button>
+				<button id="btnVerITV">Alerta ITV</button>
+			</div>
+			<br>
+			<table>
+				<thead>
+					<tr>
+						<th scope="col">Matrícula</th>
+						<th scope="col">Modelo</th>
+						<th scope="col">Precio</th>
+						<th scope="col">ITV</th>
+						<th scope="col">Acciones</th>
+					</tr>
+				</thead>
+				<tbody id="cuerpoTabla">
+				</tbody>
+			</table>
+			<br>
+			<p>
+				<mark>Seguridad Eliminar:</mark>
+				Escriba la matrícula: <input type="text" id="inputSeguridad">
+			</p>
+		</div>
+		<div class="total" id="ingresoMaximo">
+			<h3>Ingreso Máximo Diario: 0 €</h3>
+		</div>
+	</div>
+	<div>
+		<h3>Registro de Cambios</h3>
+		<ul id="listaCambios"></ul>
+	</div>
+	<script src="UTILS_FLOTA.JS"></script>
+	<script src="script.js"></script>
+</body>
+</html>
+
+
+
